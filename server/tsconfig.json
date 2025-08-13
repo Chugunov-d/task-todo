@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    
+    
+    "types": ["node"],
+    
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "rootDir": "./src",
+
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "esModuleInterop": true,
+
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": false,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "allowSyntheticDefaultImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+  }
+}
